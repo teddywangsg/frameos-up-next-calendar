@@ -1,6 +1,6 @@
 [
   {
-    "id": "up-next-calendar",
+    "id": "frameos-calendar",
     "name": "FrameOS Up Next Calendar",
     "nodes": [
       {
@@ -198,7 +198,7 @@
         "name": "clock",
         "label": "Clock",
         "type": "select",
-        "value": "24h",
+        "value": "12h",
         "options": [
           {
             "value": "24h",
@@ -410,8 +410,8 @@
     "origin": {
       "href": "https://scenes.frameos.net/s/frameos-up-next-calendar",
       "storeSceneId": "a94a45bc-14b9-47a6-920a-c8cf2c0d4a40",
-      "version": "3",
-      "sceneId": "up-next-calendar"
+      "version": "4",
+      "sceneId": "frameos-calendar"
     }
   }
 ]
