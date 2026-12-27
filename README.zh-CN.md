@@ -27,14 +27,14 @@
 
 1. **中文字体**：把 `fonts/NotoSansCJKsc-Regular.ttf` 放到设备 microSD 卡的 `fonts/` 目录（ESP32 只读 `{assets}/fonts/` 下的 TrueType `.ttf`，不读 OTF），然后**完整重启设备**刷新字体列表。首次冷启动渲染会慢（约 2 分钟逐页读 2 MB 字体），之后有页缓存会快很多。
 2. **导入场景**：把 `scene.json` 导入你的 FrameOS（云端场景导入或对应 API），激活为当前场景。
-3. **填自己的日历**：编辑 `scene.json` 中 `merge` 节点的 `data.config.urls`（JSON 字符串数组），换成你自己的 iCal 地址：
+3. **填自己的日历**：在场景的 **Scene control** 里编辑 `iCal URLs` 字段（JSON 字符串数组），换成你自己的 iCal 地址：
    - 公开节假日：`https://calendar.google.com/calendar/ical/en.singapore%23holiday%40group.v.calendar.google.com/public/basic.ics`
    - 私密 Google 日历：Google 日历 → 设置 → 与设备同步 → 复制「Secret address in iCal format」，**不要公开分享这个地址**。
 4. **禁用长按**（可选）：云端 `frame_settings_update` 设置 `{"event_map": [], "voice_chat": false}`。
 
 ## 文件
 
-- `scene.json` — 完整 FrameOS scenes JSON，可直接导入（已脱敏，URL 为占位符）
+- `scene.json` — 完整 FrameOS scenes JSON，可直接导入（已脱敏，iCal URLs 为占位符）
 - `fonts/NotoSansCJKsc-Regular.ttf` — 中文 TrueType 字体子集，已用 FrameOS 官方 `font_for_card.py --check` 校验可逐页读取
 
 ## 字体许可
