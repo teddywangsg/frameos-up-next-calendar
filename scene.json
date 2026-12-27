@@ -1,6 +1,6 @@
 [
   {
-    "id": "up-next",
+    "id": "up-next-calendar",
     "name": "FrameOS Up Next Calendar",
     "nodes": [
       {
@@ -408,10 +408,10 @@
       }
     },
     "origin": {
-      "href": "https://scenes.frameos.net/s/up-next-copy",
-      "storeSceneId": "720ac193-6e83-47cb-aa73-512854cca5f7",
-      "version": "50",
-      "sceneId": "up-next"
+      "href": "https://scenes.frameos.net/s/frameos-up-next-calendar",
+      "storeSceneId": "a94a45bc-14b9-47a6-920a-c8cf2c0d4a40",
+      "version": "3",
+      "sceneId": "up-next-calendar"
     }
   }
 ]
